@@ -6,7 +6,7 @@
     <meta name="author" content="Yingjia Wang">
     <meta
       name="description"
-      content="Yingjia Wang is a postdoctoral research fellow at CUHK working on storage systems, including zoned and computational storage, cloud storage, and key-value systems."
+      content="Yingjia Wang is a postdoctoral researcher at CUHK working on storage systems, including zoned and computational storage, cloud storage, and key-value systems."
     >
     <title>Yingjia Wang @ CUHK</title>
     <link rel="stylesheet" href="stylesheet.css">
@@ -17,12 +17,12 @@
       <main>
         <section class="hero" aria-labelledby="page-title">
           <div>
-            <h1 id="page-title">Yingjia Wang <span lang="zh-Hans">王英嘉</span></h1>
+            <h1 id="page-title">Yingjia Wang <span lang="zh-Hans">(王英嘉)</span></h1>
             <p>
-              I am a Postdoctoral Research Fellow at
-              <a href="https://www.cuhk.edu.hk/english/index.html" target="_blank" rel="noreferrer"><strong>The Chinese University of Hong Kong (CUHK)</strong></a>,
+              I am a Postdoctoral Researcher at
+              <a href="https://www.cuhk.edu.hk/english/index.html" target="_blank" rel="noreferrer">The Chinese University of Hong Kong (CUHK)</a>,
               working with
-              <a href="https://www.cse.cuhk.edu.hk/~mcyang/" target="_blank" rel="noreferrer"><strong>Prof. Ming-Chang Yang</strong></a>.
+              <a href="https://www.cse.cuhk.edu.hk/~mcyang/" target="_blank" rel="noreferrer">Prof. Ming-Chang Yang</a>.
             </p>
             <p>
               I study how storage systems should evolve as new device interfaces expose more control while cloud-native platforms abstract away more infrastructure.
@@ -34,20 +34,25 @@
             </p>
             <nav class="profile-links" aria-label="Profile links">
               <a href="mailto:yjwang22@cse.cuhk.edu.hk">Email</a>
+              <span aria-hidden="true">&nbsp;/&nbsp;</span>
               <a href="https://scholar.google.com/citations?hl=en&amp;user=jK7Jb0wAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
+              <span aria-hidden="true">&nbsp;/&nbsp;</span>
               <a href="https://www.linkedin.com/in/yingjia-wang-3bb9a5238/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <span aria-hidden="true">&nbsp;/&nbsp;</span>
               <a href="https://github.com/yingjia-wang/" target="_blank" rel="noreferrer">GitHub</a>
             </nav>
           </div>
 
           <div class="portrait-frame">
-            <img
-              class="portrait"
-              src="images/yingjia-profile.jpg"
-              alt="Yingjia Wang standing by the sea"
-              width="300"
-              height="200"
-            >
+            <a href="images/yingjia-sunset.jpg">
+              <img
+                class="portrait"
+                src="images/yingjia-sunset.jpg"
+                alt="Yingjia Wang by the waterfront at sunset"
+                width="1500"
+                height="1000"
+              >
+            </a>
           </div>
         </section>
 
@@ -60,7 +65,7 @@
             </li>
             <li>
               <time datetime="2026-07">2026/07</time>
-              <span>I completed my Ph.D. at CUHK and continued as a Postdoctoral Research Fellow.</span>
+              <span>I completed my Ph.D. at CUHK and continued as a Postdoctoral Researcher.</span>
             </li>
             <li>
               <time datetime="2026-06">2026/06</time>
@@ -72,7 +77,7 @@
         <section id="research" class="content-section" aria-labelledby="research-title">
           <h2 id="research-title">Research</h2>
           <p class="section-lead research-overview">
-            My current research centers on redesigning storage systems for evolving abstractions at both device and cloud levels.
+            I design storage systems that help applications make better use of emerging hardware and get predictable performance from shared cloud infrastructure.
           </p>
           <p class="section-lead">
             At the device level, I study emerging storage abstractions, including Zoned Namespace (ZNS), Flexible Data Placement (FDP), and computational storage, that expose new capabilities and reshape the division of responsibilities between host software and storage devices. I design new interfaces and cross-layer mechanisms to make these capabilities truly practical for storage engines and data systems.
@@ -85,96 +90,79 @@
         <section id="publications" class="content-section" aria-labelledby="publications-title">
           <div class="section-heading-row">
             <h2 id="publications-title">Selected Publications</h2>
-            <a class="secondary-link" href="https://scholar.google.com/citations?hl=en&amp;user=jK7Jb0wAAAAJ" target="_blank" rel="noreferrer">Full list ↗</a>
+            <a class="secondary-link" href="https://scholar.google.com/citations?hl=en&amp;user=jK7Jb0wAAAAJ" target="_blank" rel="noreferrer">
+              Full list
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 13 13 3 M5 3h8v8"/>
+              </svg>
+            </a>
           </div>
 
-          <div class="topic-group topic-zoned">
-            <h3>Zoned Storage &amp; Computational Storage</h3>
-            <ol class="publication-list">
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://dl.acm.org/doi/10.1145/3829366" target="_blank" rel="noreferrer">Boosting ZNS SSD Write Performance with Zora</a>
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong>, Yuhong Liang, Zhisheng Hu, and Ming-Chang Yang</p>
-                <p class="venue">Accepted and to appear in ACM Transactions on Storage (<strong>TOS</strong>) <span class="venue-rank">CCF A</span></p>
-              </li>
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://ieeexplore.ieee.org/document/10946825" target="_blank" rel="noreferrer">Reviving In-Storage Hardware Compression on ZNS SSDs through Host-SSD Collaboration</a>
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong>, Tao Lu, Yuhong Liang, Xiang Chen, and Ming-Chang Yang</p>
-                <p class="venue">IEEE International Symposium on High-Performance Computer Architecture (<strong>HPCA</strong>), Las Vegas, NV, USA, March 1–5, 2025 <span class="venue-rank">CCF A</span></p>
-              </li>
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://ieeexplore.ieee.org/document/10633903" target="_blank" rel="noreferrer">Land of Oz: Resolving Orderless Writes in Zoned Namespace SSDs</a>
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong>, You Zhou, Fei Wu, Jie Zhang, and Ming-Chang Yang</p>
-                <p class="venue">IEEE Transactions on Computers (<strong>TC</strong>), vol. 73, no. 11, pp. 2520–2533, November 2024 <span class="venue-rank">CCF A</span></p>
-              </li>
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://dl.acm.org/doi/10.1145/3676536.3676653" target="_blank" rel="noreferrer">ZnH2: Augmenting ZNS-based Storage System with Host-Managed Heterogeneous Zones</a>
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong>, Lok Yin Chow, Xirui Nie, Yuhong Liang, and Ming-Chang Yang</p>
-                <p class="venue">ACM/IEEE International Conference on Computer-Aided Design (<strong>ICCAD</strong>), New York, NY, USA, October 27–31, 2024 <span class="venue-rank">CCF B / CSRankings</span></p>
-              </li>
-            </ol>
-          </div>
-
-          <div class="topic-group topic-kv">
-            <h3>Key-Value Storage for Cloud-Native Databases &amp; New Hardware</h3>
-            <ol class="publication-list">
-              <li class="publication">
-                <p class="publication-title">
-                  TurboEngine: A Cost-Effective LSM-Tree-based Storage Engine for Multi-Tenant Serverless Cloud Databases
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong>, Caixin Gong, Yuhong Liang, Zhisheng Hu, Huan Liu, Guoyun Zhu, Wenchao Zhou, Wei Zhang, Feifei Li, Dingwen Tao, and Ming-Chang Yang</p>
-                <p class="venue">International Conference on Very Large Data Bases (<strong>VLDB</strong>), Athens, Greece, August 23–27, 2027 <span class="venue-rank">CCF A</span></p>
-              </li>
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://dl.acm.org/doi/10.1145/3786667" target="_blank" rel="noreferrer">Making LSM-Tree-based Key-Value Store Practical and Efficient for Multi-Tenant Serverless Cloud Databases</a>
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong>, Caixin Gong, Guoyun Zhu, Sheng Wang, Zhengheng Wang, Huan Liu, Junzhi Shi, Wu Qin, Wei Zhang, Feifei Li, and Ming-Chang Yang</p>
-                <p class="venue">ACM SIGMOD International Conference on Management of Data (<strong>SIGMOD</strong>), Bengaluru, India, May 31–June 5, 2026 <span class="venue-rank">CCF A</span></p>
-              </li>
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://dl.acm.org/doi/10.1145/3715331" target="_blank" rel="noreferrer">ZonesDB: Building Write-Optimized and Space-Adaptive Key-Value Store on Zoned Storage with Fragmented LSM Tree</a>
-                </p>
-                <p class="authors">Yuhong Liang, <strong>Yingjia Wang</strong>, Tsun-Yu Yang, Matias Bjørling, and Ming-Chang Yang</p>
-                <p class="venue">ACM Transactions on Storage (<strong>TOS</strong>), vol. 21, no. 2, article 17, pp. 1–24, May 2025 <span class="venue-rank">CCF A</span></p>
-              </li>
-            </ol>
-          </div>
-
-          <div class="topic-group topic-cloud">
-            <h3>Cloud Storage Performance Characterization</h3>
-            <ol class="publication-list">
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://arxiv.org/abs/2607.20319" target="_blank" rel="noreferrer">Black-Box Performance Evaluation of Elastic Block Storage: Contract, Rate-Limiting Model, and Software Exploration</a>
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong> and Ming-Chang Yang</p>
-                <p class="venue">arXiv, under review</p>
-              </li>
-              <li class="publication">
-                <p class="publication-title">
-                  <a href="https://ieeexplore.ieee.org/document/11132948" target="_blank" rel="noreferrer">The Unwritten Contract of Cloud-based Elastic Solid-State Drives</a>
-                </p>
-                <p class="authors"><strong>Yingjia Wang</strong> and Ming-Chang Yang</p>
-                <p class="venue">ACM/IEEE The Chips to Systems Conference (<strong>DAC</strong>), San Francisco, CA, USA, June 22–25, 2025 <span class="venue-rank">CCF A</span></p>
-              </li>
-            </ol>
-          </div>
+          <ul class="publication-list">
+            <li class="publication">
+              <p class="publication-title">
+                <strong>Black-Box Performance Evaluation of Elastic Block Storage: Contract, Rate-Limiting Model, and Software Exploration</strong> [<a href="https://arxiv.org/pdf/2607.20319" target="_blank" rel="noreferrer" aria-label="PDF: Black-Box Performance Evaluation of Elastic Block Storage: Contract, Rate-Limiting Model, and Software Exploration">pdf</a>]
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span> and Ming-Chang Yang</p>
+              <p class="venue">arXiv, under review</p>
+            </li>
+            <li class="publication">
+              <p class="publication-title">
+                <strong>Boosting ZNS SSD Write Performance with Zora</strong> [<a href="https://dl.acm.org/doi/pdf/10.1145/3829366" target="_blank" rel="noreferrer" aria-label="PDF: Boosting ZNS SSD Write Performance with Zora">pdf</a>]
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span>, Yuhong Liang, Zhisheng Hu, and Ming-Chang Yang</p>
+              <p class="venue">Accepted and to appear in ACM Transactions on Storage (<strong>TOS</strong>) <span class="venue-rank">(CCF A)</span></p>
+            </li>
+            <li class="publication">
+              <p class="publication-title">
+                <strong>TurboEngine: A Cost-Effective LSM-Tree-based Storage Engine for Multi-Tenant Serverless Cloud Databases</strong>
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span>, Caixin Gong, Yuhong Liang, Zhisheng Hu, Huan Liu, Guoyun Zhu, Wenchao Zhou, Wei Zhang, Feifei Li, Dingwen Tao, and Ming-Chang Yang</p>
+              <p class="venue">International Conference on Very Large Data Bases (<strong>VLDB</strong>), Athens, Greece, August 23–27, 2027 <span class="venue-rank">(CCF A, deployed in Alibaba Tair Serverless KV)</span></p>
+            </li>
+            <li class="publication">
+              <p class="publication-title">
+                <strong>Making LSM-Tree-based Key-Value Store Practical and Efficient for Multi-Tenant Serverless Cloud Databases</strong> [<a href="papers/mtlsm-final.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Making LSM-Tree-based Key-Value Store Practical and Efficient for Multi-Tenant Serverless Cloud Databases">pdf</a>]
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span>, Caixin Gong, Guoyun Zhu, Sheng Wang, Zhengheng Wang, Huan Liu, Junzhi Shi, Wu Qin, Wei Zhang, Feifei Li, and Ming-Chang Yang</p>
+              <p class="venue">ACM SIGMOD International Conference on Management of Data (<strong>SIGMOD</strong>), Bengaluru, India, May 31–June 5, 2026 <span class="venue-rank">(CCF A, deployed in Alibaba Tair Serverless KV)</span></p>
+            </li>
+            <li class="publication">
+              <p class="publication-title">
+                <strong>The Unwritten Contract of Cloud-based Elastic Solid-State Drives</strong> [<a href="https://arxiv.org/pdf/2508.17372" target="_blank" rel="noreferrer" aria-label="PDF: The Unwritten Contract of Cloud-based Elastic Solid-State Drives">pdf</a>]
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span> and Ming-Chang Yang</p>
+              <p class="venue">ACM/IEEE The Chips to Systems Conference (<strong>DAC</strong>), San Francisco, CA, USA, June 22–25, 2025 <span class="venue-rank">(CCF A)</span></p>
+            </li>
+            <li class="publication">
+              <p class="publication-title">
+                <strong>Reviving In-Storage Hardware Compression on ZNS SSDs through Host-SSD Collaboration</strong> [<a href="papers/cczns-final.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Reviving In-Storage Hardware Compression on ZNS SSDs through Host-SSD Collaboration">pdf</a>]
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span>, Tao Lu, Yuhong Liang, Xiang Chen, and Ming-Chang Yang</p>
+              <p class="venue">IEEE International Symposium on High-Performance Computer Architecture (<strong>HPCA</strong>), Las Vegas, NV, USA, March 1–5, 2025 <span class="venue-rank">(CCF A)</span></p>
+            </li>
+            <li class="publication">
+              <p class="publication-title">
+                <strong>Land of Oz: Resolving Orderless Writes in Zoned Namespace SSDs</strong> [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10633903" target="_blank" rel="noreferrer" aria-label="PDF: Land of Oz: Resolving Orderless Writes in Zoned Namespace SSDs">pdf</a>]
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span>, You Zhou, Fei Wu, Jie Zhang, and Ming-Chang Yang</p>
+              <p class="venue">IEEE Transactions on Computers (<strong>TC</strong>), vol. 73, no. 11, pp. 2520–2533, November 2024 <span class="venue-rank">(CCF A)</span></p>
+            </li>
+            <li class="publication">
+              <p class="publication-title">
+                <strong>ZnH2: Augmenting ZNS-based Storage System with Host-Managed Heterogeneous Zones</strong> [<a href="papers/znh2-final.pdf" target="_blank" rel="noreferrer" aria-label="PDF: ZnH2: Augmenting ZNS-based Storage System with Host-Managed Heterogeneous Zones">pdf</a>]
+              </p>
+              <p class="authors"><span class="author-self">Yingjia Wang</span>, Lok Yin Chow, Xirui Nie, Yuhong Liang, and Ming-Chang Yang</p>
+              <p class="venue">ACM/IEEE International Conference on Computer-Aided Design (<strong>ICCAD</strong>), New York, NY, USA, October 27–31, 2024 <span class="venue-rank">(CCF B / CSRankings)</span></p>
+            </li>
+          </ul>
         </section>
 
         <section id="service" class="content-section" aria-labelledby="service-title">
           <h2 id="service-title">Services</h2>
           <ul class="simple-list">
             <li>
-              Program Committee: NAS 2026
+              Program Committee: HPDC 2027, ISCA 2027, NAS 2026
             </li>
             <li>
               Journal Reviewer: TC, TPDS
@@ -194,7 +182,7 @@
 
         <section id="misc" class="content-section" aria-labelledby="misc-title">
           <h2 id="misc-title">Misc</h2>
-          <p class="misc-copy">I am a passionate traveler (mostly traveling solo and on a budget) and have visited 24 countries/regions around the world. My lifelong goal is to visit at least 100 countries/regions, spending at least one week in each.</p>
+          <p class="misc-copy">I am a passionate traveler (mostly traveling solo and on a budget) and have visited 26 countries/regions around the world.</p>
           <ul class="travel-flags" aria-label="Countries and regions visited">
             <li><span role="img" aria-label="Mainland China" title="Mainland China">🇨🇳</span></li>
             <li><span role="img" aria-label="South Korea" title="South Korea">🇰🇷</span></li>
@@ -220,23 +208,16 @@
             <li><span role="img" aria-label="Oman" title="Oman">🇴🇲</span></li>
             <li><span role="img" aria-label="Tanzania" title="Tanzania">🇹🇿</span></li>
             <li><span role="img" aria-label="Russia" title="Russia">🇷🇺</span></li>
+            <li><span role="img" aria-label="Georgia" title="Georgia">🇬🇪</span></li>
+            <li><span role="img" aria-label="Armenia" title="Armenia">🇦🇲</span></li>
           </ul>
         </section>
 
       </main>
 
       <footer>
-        <div class="visitor-map" aria-label="Visitor map">
-          <script
-            type="text/javascript"
-            id="mapmyvisitors"
-            src="https://mapmyvisitors.com/map.js?cl=080808&amp;w=a&amp;t=tt&amp;d=TS9oYZSmFKtR37UjPpzuz2Nctrq-eUoTVRBasOyL-Uc&amp;co=ffffff&amp;cmo=3acc3a&amp;cmn=ff5353&amp;ct=808080"
-          ></script>
-        </div>
-        <div class="footer-meta">
-          <p>Last updated September 19, 2026</p>
-          <p>&copy; 2026 Yingjia Wang.</p>
-        </div>
+        <p>Last updated November 28, 2026</p>
+        <p>Modified from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron’s template</a>.</p>
       </footer>
     </div>
   </body>
