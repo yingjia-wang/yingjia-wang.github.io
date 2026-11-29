@@ -48,11 +48,13 @@ body {
   margin: 8px auto;
 }
 
+main { display: grid; gap: 30px; padding-bottom: 15px; }
+
 .hero {
   display: grid;
   grid-template-columns: 56% 44%;
   align-items: center;
-  padding: 22px 20px 12px;
+  padding: 22px 20px 0;
 }
 
 .hero > div:first-child { padding: 0 12px 0 4px; }
@@ -73,7 +75,7 @@ a { color: #1772d0; text-decoration: none; }
 a:hover, a:focus-visible { color: #f09228; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
-.profile-links { margin: 1em 0; text-align: center; }
+.profile-links { margin: 1em 0 0; text-align: center; }
 .profile-links a { display: inline-block; }
 
 .portrait-frame {
@@ -101,18 +103,18 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
   border-radius: 50%;
 }
 
-.content-section { padding: 15px 20px; }
-h2 { font-size: 1.375rem; margin: 0 0 0.65em; }
+.content-section { min-width: 0; padding: 0 20px; }
+h2 { font-size: 1.375rem; margin: 0; }
+.content-section > :first-child + * { margin-top: 14px; }
+.content-section > :last-child { margin-bottom: 0; }
 
 .news-list { padding: 0; margin: 0; list-style: none; }
 .news-list li { display: grid; grid-template-columns: 8ch 1fr; gap: 0.8em; }
 .news-list li + li { margin-top: 0.3em; }
 .news-list time { font-variant-numeric: tabular-nums; }
-.section-heading-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.8em; }
-.section-heading-row h2 { margin: 0; }
+.section-heading-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.8em; }
 .secondary-link { display: inline-flex; align-items: center; gap: 0.25em; }
 .publication-list, .simple-list { padding-left: 1.6em; margin: 0; }
-.publication-list { margin-top: 0.9em; }
 .publication + .publication { margin-top: 1em; }
 .publication p { margin: 0; }
 .authors { color: #76767a; text-wrap: pretty; }
@@ -126,7 +128,7 @@ footer p:last-child { margin-left: auto; text-align: right; }
 
 @media (max-width: 650px) {
   body { font-size: 1rem; }
-  .hero { grid-template-columns: 1fr; gap: 0.5rem; }
+  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
   .hero > div:first-child { padding: 0; }
   .portrait-frame { width: min(80%, 252px); justify-self: center; }
 }
